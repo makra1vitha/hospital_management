@@ -1,0 +1,25 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<h1 class="text-2xl font-bold mb-4">Appointments</h1>
+<table class="min-w-full bg-white">
+    <thead>
+        <tr>
+            <th class="py-2 px-4 border-b">Patient</th>
+            <th class="py-2 px-4 border-b">Doctor</th>
+            <th class="py-2 px-4 border-b">Date</th>
+            <th class="py-2 px-4 border-b">Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for appointment in appointments %}
+        <tr>
+            <td class="py-2 px-4 border-b">{{ appointment.patient }}</td>
+            <td class="py-2 px-4 border-b">{{ appointment.doctor }}</td>
+            <td class="py-2 px-4 border-b">{{ appointment.appointment_date }}</td>
+            <td class="py-2 px-4 border-b">{{ appointment.status }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

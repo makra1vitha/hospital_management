@@ -1,0 +1,25 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<h1 class="text-2xl font-bold mb-4">Billings</h1>
+<table class="min-w-full bg-white">
+    <thead>
+        <tr>
+            <th class="py-2 px-4 border-b">Patient</th>
+            <th class="py-2 px-4 border-b">Appointment</th>
+            <th class="py-2 px-4 border-b">Amount</th>
+            <th class="py-2 px-4 border-b">Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for billing in billings %}
+        <tr>
+            <td class="py-2 px-4 border-b">{{ billing.patient }}</td>
+            <td class="py-2 px-4 border-b">{{ billing.appointment }}</td>
+            <td class="py-2 px-4 border-b">{{ billing.amount }}</td>
+            <td class="py-2 px-4 border-b">{{ billing.status }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

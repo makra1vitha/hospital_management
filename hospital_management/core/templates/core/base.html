@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+    <nav class="bg-gray-800 text-white p-4">
+        <div class="container mx-auto">
+            <a href="/" class="font-bold">Clinic Management</a>
+            <ul class="flex space-x-4 float-right">
+                <li><a href="{% url 'patient_list' %}">Patients</a></li>
+                <li><a href="{% url 'staff_list' %}">Staff</a></li>
+                <li><a href="{% url 'appointment_list' %}">Appointments</a></li>
+                <li><a href="{% url 'medical_list' %}">Medicals</a></li>
+                <li><a href="{% url 'billing_list' %}">Billings</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container mx-auto p-4">
+        {% block content %}
+        {% endblock %}
+    </div>
+</body>
+</html>

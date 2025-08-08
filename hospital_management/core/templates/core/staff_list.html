@@ -1,0 +1,23 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<h1 class="text-2xl font-bold mb-4">Staff</h1>
+<table class="min-w-full bg-white">
+    <thead>
+        <tr>
+            <th class="py-2 px-4 border-b">Name</th>
+            <th class="py-2 px-4 border-b">Role</th>
+            <th class="py-2 px-4 border-b">Department</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for member in staff %}
+        <tr>
+            <td class="py-2 px-4 border-b">{{ member.full_name }}</td>
+            <td class="py-2 px-4 border-b">{{ member.role }}</td>
+            <td class="py-2 px-4 border-b">{{ member.department }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
